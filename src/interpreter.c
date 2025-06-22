@@ -69,8 +69,8 @@ void read_saved_vars(struct char_data *ch);
 void remove_player(int pfilepos);
 void assemblies_parse(struct descriptor_data *d, char *arg);
 extern void assedit_parse(struct descriptor_data *d, char *arg);
-int class_ok_race[NUM_RACES][NUM_CLASSES];
-int race_ok_gender[NUM_SEX][NUM_RACES];
+extern int class_ok_race[NUM_RACES][NUM_CLASSES]; // prool add extern
+extern int race_ok_gender[NUM_SEX][NUM_RACES];
 void gedit_disp_menu(struct descriptor_data *d);
 void gedit_parse(struct descriptor_data *d, char *arg);
 void cedit_creation(struct char_data *ch);

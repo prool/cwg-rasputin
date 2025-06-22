@@ -40,8 +40,8 @@ int level_exp(int level);
 void gain_level(struct char_data *ch, int whichclass);
 int feat_is_available(struct char_data *ch, int featnum, int iarg, char *sarg);
 int find_feat_num(char *name);
-int feat_sort_info[MAX_FEATS + 1];
-int prestige_classes[NUM_CLASSES];
+extern int feat_sort_info[MAX_FEATS + 1];
+extern int prestige_classes[NUM_CLASSES]; // prool add extern
 
 /* Local variables */
 struct guild_data *guild_index;

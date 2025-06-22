@@ -635,7 +635,7 @@ char level_version[READ_SIZE];
 int level_vernum = 0;
 int save_classes[SAVING_WILL+1][NUM_CLASSES];
 int basehit_classes[NUM_CLASSES];
-int exp_multiplier;
+extern int exp_multiplier; // prool: add extern
 
 byte object_saving_throws(int material_type, int type)
 {

@@ -805,7 +805,7 @@ int base_hit(int hit_type, int chclass, int level)
 
   switch (hit_type) {
   case BASEHIT_MANUAL:
-    log("Base hit undefined for class %s", pc_class_types[chclass]);
+    //log("Base hit undefined for class %s", pc_class_types[chclass]);
     return 0;
   case BASEHIT_LOW:
     return level / 2;
@@ -2240,15 +2240,15 @@ int load_levels()
   }
   fclose(fp);
 
+#if 0 // by prool
   for (cls = 0; cls < NUM_CLASSES; cls++) 
     log("Base hit for class %s: %s", class_names[cls], basehit_type_names[basehit_classes[cls]]);
-
   for (cls = 0; cls < NUM_CLASSES; cls++)
     log("Saves for class %s: fort=%s, reflex=%s, will=%s", class_names[cls],
         save_type_names[save_classes[SAVING_FORTITUDE][cls]],
         save_type_names[save_classes[SAVING_REFLEX][cls]],
         save_type_names[save_classes[SAVING_WILL][cls]]);
-
+#endif
   return 0;
 }
 

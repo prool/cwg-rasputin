@@ -2361,7 +2361,8 @@ int process_input(struct descriptor_data *t)
 	  } else
 	    space_left++;
 	}
-      } else if (isprool(*ptr)) { /* isascii() && isprint() */ // prool: enable non ASCII chars (f.e., cyrillic, UTF-8, etc)
+      } else if (isascii(*ptr) && isprint(*ptr)) {
+      ///} else if (isprool(*ptr)) { /* isascii() && isprint() */ // prool: enable non ASCII chars (f.e., cyrillic, UTF-8, etc)
 	if ((*(write_point++) = *ptr) == '$') {		/* copy one character */
 	  *(write_point++) = '$';	/* if it's a $, double it */
 	  space_left -= 2;

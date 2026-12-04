@@ -25,6 +25,10 @@ CVSHEADER("$CVSHeader: cwg/rasputin/src/utils.c,v 1.9 2005/01/04 21:24:29 fnord 
 #include "constants.h"
 #include "oasis.h"
 
+#ifdef ANDROID // by prool
+#define S_IWRITE 0x0080
+#define S_IEXEC 0x0040
+#endif
 
 /* external globals */
 extern struct time_data time_info;
